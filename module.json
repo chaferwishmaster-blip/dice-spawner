@@ -1,0 +1,17 @@
+{
+  "name": "dice-spawner",
+  "title": "Dice Spawner",
+  "description": "A module to spawn static, persistent 3D dice on the Dice So Nice canvas.",
+  "version": "1.0.0",
+  "author": "Assistant",
+  "minimumCoreVersion": "12.0.0",
+  "compatibleCoreVersion": "12.0.0",
+  "esmodules": ["scripts/main.js"],
+  "dependencies": [
+    {
+      "name": "dice-so-nice",
+      "type": "module"
+    }
+  ],
+  "socket": true
+}
